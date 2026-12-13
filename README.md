@@ -1,94 +1,120 @@
-# Salut, je suis Meriem El Fasely ! 👋
+# Hi, I'm Meriem El Fasely 👋
 
-### 🎓 Étudiante en Licence Ingénierie Informatique (LST-2I)
-**FST Mohammedia | Casablanca, Maroc 📍**
+### Software Engineering Student | AI & Software Development
 
-Passionnée par l'informatique, je développe mes compétences en **programmation**, **développement web**, **IA** et **Machine Learning**. Actuellement à la recherche d'un **stage de fin d'études (PFE) de 2 mois (avril–mai 2025)**.
+📍 Casablanca, Morocco
 
----
+I'm a Software Engineering student passionate about building software solutions and exploring the intersection of **Artificial Intelligence, Software Development, and Automation**.
 
-## 🛠 Compétences Techniques
-
-| Domaine | Technologies |
-| :--- | :--- |
-| **Langages** | ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) |
-| **Web** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) |
-| **Data & IA** | ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) |
-| **Bases de données** | ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) |
-| **Outils** | ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) |
+I enjoy learning new technologies, solving problems, and turning ideas into practical applications. Currently expanding my knowledge in software engineering, AI systems, and intelligent automation.
 
 ---
 
-## 🚀 Projets Phares
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | C, C++, Java, Python, PHP |
+| **Web Development** | HTML5, CSS3, JavaScript |
+| **Artificial Intelligence** | Machine Learning, Scikit-learn, Pandas, RAG, LangChain |
+| **AI & Backend** | FastAPI, ChromaDB, Streamlit |
+| **Databases** | MySQL, PostgreSQL, SQL |
+| **Tools & Platforms** | Git, GitHub, VS Code, Jupyter Notebook, Linux |
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 CourseGen Studio Pro
+
+*Multi-agent RAG platform for generating and validating AI-powered training content.*
+
+- **Features:** Document retrieval, syllabus generation, educational content creation, exam generation, and expert validation.
+- **Technologies:** Python, FastAPI, LangChain, ChromaDB, PyMuPDF, Generative AI.
 
 ### 🏥 [Diabete-Vision-IA](https://github.com/Meriem-El-Fasely/Diabete-Vision-IA)
-*Application interactive de prédiction du risque de diabète avec détection d'anomalies et visualisation PCA.*
-- **Fonctionnalités** : Prédiction (Régression Logistique), Détection d'anomalies (Isolation Forest), Visualisation 2D (PCA).
-- **Technologies** : Python, Scikit-Learn, Pandas, Streamlit.
+
+*Interactive application for diabetes risk prediction and anomaly detection.*
+
+- **Features:** Logistic Regression, Isolation Forest, PCA visualization.
+- **Technologies:** Python, Scikit-learn, Pandas, Streamlit.
 
 ### 💪 [Fitness M&H Tracker](https://github.com/Meriem-El-Fasely/Fitness_Tracker)
-*Application web full-stack de suivi sportif et nutritionnel avec tableaux de bord personnalisés.*
-- **Fonctionnalités** : Authentification, suivi corporel, statistiques, programmes d'entraînement.
-- **Technologies** : PHP (MVC), MySQL, HTML5, CSS3, JavaScript, Chart.js.
 
-### 📊 [Mini Système de Gestion des Structures de Données](https://github.com/Meriem-El-Fasely/Mini_Systeme_de_Gestion_des_Structures_de_Donnees)
-*Implémentation et visualisation graphique de structures de données et d'algorithmes en C/GTK.*
-- **Fonctionnalités** : Tri, Listes Chaînées, Piles, Files, Arbres Binaires, Graphes.
-- **Technologies** : C, GTK, Cairo.
+*Full-stack web application for fitness and nutrition tracking.*
 
-### 🤖 [Java-ML-Framework](https://github.com/Meriem-El-Fasely/Java-ML-Framework)
-*Framework inspiré de Scikit-Learn implémentant régression linéaire, KNN et pipeline d'apprentissage complet.*
-- **Fonctionnalités** : Régression Linéaire, KNN (Classification/Régression), StandardScaler, MinMaxScaler, Train/Test Split.
-- **Technologies** : Java, POO, Machine Learning.
+- **Features:** Authentication, body tracking, statistics, and personalized workout programs.
+- **Technologies:** PHP (MVC), MySQL, HTML5, CSS3, JavaScript, Chart.js.
+
+### 📊 [Mini System for Data Structures](https://github.com/Meriem-El-Fasely/Mini_Systeme_de_Gestion_des_Structures_de_Donnees)
+
+*Implementation and graphical visualization of fundamental data structures and algorithms.*
+
+- **Features:** Sorting, linked lists, stacks, queues, binary trees, and graphs.
+- **Technologies:** C, GTK, Cairo.
+
+### ☕ [Java-ML-Framework](https://github.com/Meriem-El-Fasely/Java-ML-Framework)
+
+*A Java machine learning framework inspired by Scikit-learn.*
+
+- **Features:** Linear Regression, KNN, StandardScaler, MinMaxScaler, Train/Test Split.
+- **Technologies:** Java, Object-Oriented Programming, Machine Learning.
 
 ---
 
-## 🎓 Formation
+## 🎓 Education
 
-- **DEUST Mathématiques, Physique et Informatique** (2023 – 2025)  
-  *FST Mohammedia*
-- **Baccalauréat Libre – SVT** (2023 – 2024)  
-  *Casablanca*
-- **Baccalauréat – Sciences Physiques** (2022 – 2023)  
-  *Lycée Dakhla, Casablanca*
+- **Engineering Cycle – Software Engineering and Computer Systems Integration (ILISI)**  
+  FST Mohammedia | 2026 – Present
+
+- **Licence Sciences et Techniques – Computer Engineering**  
+  FST Mohammedia | 2025 – 2026
+
+- **DEUST – Mathematics, Physics and Computer Science (MIP)**  
+  FST Mohammedia | 2023 – 2025
+
+- **Baccalauréat – Physical Sciences**  
+  Lycée Dakhla, Casablanca | 2022 – 2023
 
 ---
 
 ## 📜 Certifications
 
-- ✅ **OCI Generative AI Professional** – Oracle (2025)
-- ✅ **Python Essentials 1** – Cisco Networking Academy
-- ✅ **Web Development Fundamentals** – IBM SkillsBuild
+- **Oracle Certified Foundations Associate – Agentic AI** – Oracle
+- **Python Essentials 1** – Cisco Networking Academy
+- **Web Development Fundamentals** – IBM SkillsBuild
 
 ---
 
-## 🌐 Langues
+## 🌍 Languages
 
-- **Arabe** : Langue maternelle
-- **Français** : Courant
-- **Anglais** : Intermédiaire (Technique)
-
----
-
-## 💡 Centres d'Intérêt
-
-- 🧠 Développement logiciel, IA et Data
-- 🤝 Gestion de projets et travail en équipe
-- 🎬 Montage vidéo et design créatif
+- **Arabic:** Native
+- **French:** Fluent
+- **English:** Intermediate / Technical
 
 ---
 
-## 📫 Me Contacter
+## 💡 Interests
 
-<a href="mailto:elfaselymeriem02@gmail.com" target="_blank">
+- Software Engineering & Software Architecture
+- Artificial Intelligence & Generative AI
+- AI Agents & Intelligent Automation
+- Problem Solving & Continuous Learning
+
+---
+
+## 📫 Let's Connect
+
+<a href="mailto:elfaselymeriem02@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/meriem-el-fasely/" target="_blank">
+<a href="https://www.linkedin.com/in/meriem-el-fasely/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/Meriem-El-Fasely" target="_blank">
+<a href="https://github.com/Meriem-El-Fasely">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.kaggle.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-</a>
+
+---
+
+*Always learning. Always building. Always improving.*
