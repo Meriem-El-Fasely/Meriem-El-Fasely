@@ -39,7 +39,7 @@ I enjoy learning new technologies, solving problems, and turning ideas into prac
 - **Features:** Logistic Regression, Isolation Forest, PCA visualization.
 - **Technologies:** Python, Scikit-learn, Pandas, Streamlit.
 
-### 💪 [Fitness M&H Tracker](https://github.com/Meriem-El-Fasely/Fitness_Tracker)
+### 💪 [Fitness M&H Tracker](https://github.com/Meriem-El-Fasely/PROJET_FITNESS_TRACKER)
 
 *Full-stack web application for fitness and nutrition tracking.*
 
